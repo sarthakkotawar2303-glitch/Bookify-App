@@ -1,0 +1,12 @@
+/* App background */
+body {
+  background: linear-gradient(135deg, #f5f7fa, #e4e8ee);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* App container spacing */
+.app-wrapper {
+  min-height: 100vh;
+}
